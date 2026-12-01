@@ -34,8 +34,8 @@ const initialValues = {
   orifice: { capacity: "1000", type: "rect", width: "0.5", height: "0.4", coefficient: "0.62" },
   vnotch: { capacity: "100", notchCount: "1" },
   diameter: { velocity: "0.8", capacity: "1000" },
-  pac: { mode: "minute", capacity: "1000", dose: "20", specificGravity: "1.2", operationHours: "24", minuteDose: "10" },
-  polymer: { capacity: "1000", dose: "2", dissolution: "0.2" },
+  pac: { mode: "minute", capacity: "0", dose: "0", specificGravity: "1.368", operationHours: "24", minuteDose: "0" },
+  polymer: { capacity: "0", dose: "0.1", dissolution: "0.1" },
   mixing: {
     mode: "rapid",
     rapid: { capacity: "1000", length: "2", width: "2", height: "2.5" },
